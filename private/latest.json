@@ -1,0 +1,19 @@
+{
+  "version": "0.5.15",
+  "notes": "Merge pull request #9 from tampahoopsfactory-blip/claude/private-ai-editions",
+  "pub_date": "2026-12-07T21:38:31.363Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdXZwTG1DMWR3Ykhub0EwQzl1Wk4wU0FiMEZsL2pZWXJEMlBYQTY2VVVQRUpoNThMQVZvUE90ZEVhWDhRZmtYT2tCZTdobnRFbHFZbWNiNmJFNkVnMWs2UEhCeDBFUEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc4OTE0CWZpbGU6UGFyYWR5bSBQcml2YXRlIEFJLmFwcC50YXIuZ3oJdmVyc2lvbjowLjUuMTUKM2hJTHUrckhGREhHUmZmYW5Bc0IzendwN3FhMEpuak9Vd21GWlE1QlZqUW5QcUM4cVI3OEc0MjhHRUJiMjVQUXZMdWhQb0MwK1ErOXpPTU1GWHRWRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/tampahoopsfactory-blip/paradym-ai-updates/main/private/Paradym-Private-AI_0.5.15_mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdXZwTG1DMWR3Ykhub0EwQzl1Wk4wU0FiMEZsL2pZWXJEMlBYQTY2VVVQRUpoNThMQVZvUE90ZEVhWDhRZmtYT2tCZTdobnRFbHFZbWNiNmJFNkVnMWs2UEhCeDBFUEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc4OTE0CWZpbGU6UGFyYWR5bSBQcml2YXRlIEFJLmFwcC50YXIuZ3oJdmVyc2lvbjowLjUuMTUKM2hJTHUrckhGREhHUmZmYW5Bc0IzendwN3FhMEpuak9Vd21GWlE1QlZqUW5QcUM4cVI3OEc0MjhHRUJiMjVQUXZMdWhQb0MwK1ErOXpPTU1GWHRWRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/tampahoopsfactory-blip/paradym-ai-updates/main/private/Paradym-Private-AI_0.5.15_mac.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdXZwTG1DMWR3YklqN1FnRld0WmY1V3k0dG5uSkJNYk0wME1aQlRGNHkrZzFEQ0cxOUtBb3Z4SzZRcXFlVmNxMjEyM1hxNGlFN3lET1k0SnA1NFBYRVZ1VG5KNFBPckF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5NDI2CWZpbGU6UGFyYWR5bSBQcml2YXRlIEFJXzAuNS4xNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjE1CmhMMU5XdWpsNlM3RTl0dXJXTTZGYy9rM2JsK3l3Y1E4dnRUMUNOakRWMUZ6Q28zQXBaR2J2NWpLWDRFcEFieWVEN2wzRzdFbXJrWGN4WnNpcUhGaURRPT0K",
+      "url": "https://raw.githubusercontent.com/tampahoopsfactory-blip/paradym-ai-updates/main/private/Paradym-Private-AI_0.5.15_windows-setup.exe"
+    }
+  }
+}

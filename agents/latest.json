@@ -1,0 +1,19 @@
+{
+  "version": "0.5.15",
+  "notes": "Merge pull request #9 from tampahoopsfactory-blip/claude/private-ai-editions",
+  "pub_date": "2026-12-07T21:38:31.363Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdXZwTG1DMWR3YktkZVBaRGRveEoxRDUrVmRvbW5tbWQ1TEFvTkd1Ulp1ekwyMW5iSjE1R0F6Ri9rYXByMWs0b21ZOTN3THpOMW42TGIzaWlvRUkzUjBUZmRhc0FUZnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc4OTAzCWZpbGU6UGFyYWR5bSBBSSBBZ2VudHMuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4xNQp4MGhRdDJKV01oRERoeGFMSzF2Y3h1TUYrWWVzUm9OcDRUclorWlRvV3Fydy90QldjenJtbXFQeERvTysrMTJDOGFCZ29oZnhzSTUxWkE5dUdrVUJDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/tampahoopsfactory-blip/paradym-ai-updates/main/agents/Paradym-AI-Agents_0.5.15_mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdXZwTG1DMWR3YktkZVBaRGRveEoxRDUrVmRvbW5tbWQ1TEFvTkd1Ulp1ekwyMW5iSjE1R0F6Ri9rYXByMWs0b21ZOTN3THpOMW42TGIzaWlvRUkzUjBUZmRhc0FUZnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc4OTAzCWZpbGU6UGFyYWR5bSBBSSBBZ2VudHMuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4xNQp4MGhRdDJKV01oRERoeGFMSzF2Y3h1TUYrWWVzUm9OcDRUclorWlRvV3Fydy90QldjenJtbXFQeERvTysrMTJDOGFCZ29oZnhzSTUxWkE5dUdrVUJDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/tampahoopsfactory-blip/paradym-ai-updates/main/agents/Paradym-AI-Agents_0.5.15_mac.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdXZwTG1DMWR3YkFtRFdLYi9rZVIwM3dGd3lUMHFmdWtLL2IybzcyM3NCZlZ4Z1ZGT21kWkNvTVZOc1QxZklDNmFrM1hTSy9tcUxEbEJSTE1IcjZUSVhsZG1KYXMwRkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5MTk5CWZpbGU6UGFyYWR5bSBBSSBBZ2VudHNfMC41LjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTUKWDdrT1dlOC9Fb3ZVZXlHWVpGU1VsUVRFUURBTW9IelRFM3NPRElmVWMybW9sMEZubzRRS1NrNVFDOW9xWDc2UHBZVmg4QlFTSXJVVFdlS3A1bXBQQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/tampahoopsfactory-blip/paradym-ai-updates/main/agents/Paradym-AI-Agents_0.5.15_windows-setup.exe"
+    }
+  }
+}
